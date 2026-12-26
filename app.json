@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "scheme": "com.ramez.lahzy.Offline_Shop_Release",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app need access your photos to get your profile pictures ."
+        }
+      ],
+      "expo-build-properties",
+      "expo-localization"
+    ],
+    "name": "Offline Shop",
+    "slug": "offline-shop-rn",
+    "version": "5.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/appIcon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_KEY"
+        }
+      },
+      "package": "com.ramez.lahzy.Offline_Shop_Release",
+      "useNextNotificationsApi": true,
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/appIcon.png",
+        "backgroundColor": "#000000"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "versionCode": 16
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  },
+  "react-native-google-mobile-ads": {
+    "android_app_id": "YOUR_ADMOB_APP_ID",
+    "ios_app_id": "YOUR_ADMOB_APP_ID"
+  }
+}

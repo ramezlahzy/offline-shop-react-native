@@ -1,0 +1,23 @@
+node_modules/
+.expo/
+dist/
+web-build/
+android/
+ios/
+
+# Private settings and keys
+config.js
+google-services.json
+GoogleService-Info.plist
+*service-account*.json
+*server-account*.json
+*.jks
+*.keystore
+*.p8
+*.p12
+
+.DS_Store
+.idea/
+*.iml
+npm-debug.*
+yarn-error.log
